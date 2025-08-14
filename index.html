@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<!-- Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'GA_TRACKING_ID');
+	</script>
+
+	<title>Funky</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+	<!--CSS-->
+	<link rel="stylesheet" href="Archivos/css/main.css">
+	<link rel="stylesheet" href="Archivos/css/animate.css">
+
+	<!--Externos opcional-->
+	<link rel="stylesheet" href="Archivos/css/plugins.css" />
+	<link rel="stylesheet" href="Archivos/css/roboto-webfont.css" />
+	<script src="Archivos/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+  
+</head>
+<body>
+	<!--[if lt IE 8]>
+		<p class="upgrade">Estas usando una versión desactualizada de Internet Explorer. Por favor actualiza tu navegador para obtener una mejor experiencia.</p>
+	<![endif]-->
+	<!-- Navegación-->
+	<nav id="menu-main" class="navbar navbar-default hidden-xs">
+	  <div class="container-fluid"> 
+		
+		<div class="navbar-header">
+			<div class="social-icon col-xs-3" align="center">
+                <a href="http://www.facebook.com/diversionFunky" target="_blank"><i class="fa fa-facebook"></i></a>
+				<a href="http://www.instagram.com/diversionfunky" target="_blank"><i class="fa fa-instagram"></i></a>
+            </div>
+			
+			<div class="navlogo col-xs-6" align="center">
+				<a class="navbar-brand" href="index.html"><img src="Archivos/images/logo-funky.png" alt="Logo"/></a> 
+			</div>
+			
+			<div class="hamburger-menu col-xs-3" align="center">
+				<div id="hamburger1" class="hamburger1">
+					<p style=font-size:15px>MENU <span class="glyphicon glyphicon-menu-hamburger"></span></p>
+				</div>
+				<div id="hamburger2" class="hamburger2">
+					<p><span class="glyphicon glyphicon-menu-hamburger"></span></p>
+				</div>
+			</div>
+		
+		</div>
+		
+	  </div>
+	</nav>
+	
+	<nav id="menu-main" class="navbar navbar-default hidden-lg hidden-md hidden-sm">
+	  <div class="container-fluid"> 
+		
+		<div class="navbar-header">
+			<div class="social-icon col-xs-4" align="center">
+                <a href="http://www.facebook.com/diversionFunky" target="_blank"><i class="fa fa-facebook"></i></a>
+				<a href="http://www.instagram.com/diversionfunky" target="_blank"><i class="fa fa-instagram"></i></a>
+            </div>
+			
+			<div class="navlogo col-xs-5" align="center">
+				<a class="navbar-brand" href="index.html"><img src="Archivos/images/logo-funky.png" alt="Logo"/></a> 
+			</div>
+			
+			<div class="hamburger-menu col-xs-3" align="center">
+				<div id="hamburger3" class="hamburger1">
+					<p style=font-size:15px>MENU <span class="glyphicon glyphicon-menu-hamburger"></span></p>
+				</div>
+				<div id="hamburger4" class="hamburger2">
+					<p><span class="glyphicon glyphicon-menu-hamburger"></span></p>
+				</div>
+			</div>
+		
+		</div>
+		
+	  </div>
+	</nav>
+	
+	<div id="menu" class="menu" align="center">
+		<a><div id="close-menu" class="close-menu"><i class="fa fa-times-circle" aria-hidden="true"></i></div></a>
+		<a href="Marca.html"><div class="menu-item1">Nuestra Marca</div></a>
+		<a href="Feed.html"><div class="menu-item2">Comunidad</div></a>
+		<a href="Contacto.html"><div class="menu-item3">Contacto</div></a>
+		<div class="col-sm-6">
+			<a href="http://www.facebook.com/diversionFunky" target="_blank">
+				<div class="menu-face">
+					<img src="Archivos/images/facebook.png" width="60%" />
+				</div>
+			</a>
+		</div>
+					
+		<div class="col-sm-6">
+			<a href="http://www.instagram.com/diversionfunky" target="_blank">
+				<div class="menu-insta">
+					<img src="Archivos/images/instagram.png" width="60%" />
+				</div>
+			</a>
+		</div>
+	</div>
+	
+	<!--Carrusel-->
+	<div class="container-fluid wow animated fadeIn" data-wow-delay="0.1s">
+		<div id="myCarousel" class="carousel slide hidden-xs hidden-sm hidden-md" data-ride="carousel">
+		  <!-- Indicadores -->
+		  <ol class="carousel-indicators">
+			<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+			<li data-target="#myCarousel" data-slide-to="1"></li>
+		  </ol>
+		  <!-- Contenido -->
+		  <div class="carousel-inner">
+			<div class="item active">
+			  <img src="Archivos/images/banner1-lg.jpg" width="100%">
+			</div>
+			<div class="item">
+			  <img src="Archivos/images/banner2-lg.jpg" width="100%">
+			</div>
+		   </div>
+
+		  <!-- Controles -->
+		  <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+			<span class="glyphicon glyphicon-chevron-left"></span>
+			<span class="sr-only">Previous</span>
+		  </a>
+		  <a class="right carousel-control" href="#myCarousel" data-slide="next">
+			<span class="glyphicon glyphicon-chevron-right"></span>
+			<span class="sr-only">Next</span>
+		  </a>
+		</div>
+		
+		<div id="myCarousel" class="carousel slide hidden-xs hidden-sm hidden-lg" data-ride="carousel">
+		  <!-- Indicadores -->
+		  <ol class="carousel-indicators">
+			<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+			<li data-target="#myCarousel" data-slide-to="1"></li>
+		  </ol>
+		  <!-- Contenido -->
+		  <div class="carousel-inner">
+			<div class="item active">
+			  <img src="Archivos/images/banner1-md.jpg" width="100%">
+			</div>
+			<div class="item">
+			  <img src="Archivos/images/banner3-md.jpg" width="100%">
+			</div>
+		   </div>
+
+		  <!-- Controles -->
+		  <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+			<span class="glyphicon glyphicon-chevron-left"></span>
+			<span class="sr-only">Previous</span>
+		  </a>
+		  <a class="right carousel-control" href="#myCarousel" data-slide="next">
+			<span class="glyphicon glyphicon-chevron-right"></span>
+			<span class="sr-only">Next</span>
+		  </a>
+		</div>
+		
+		<div id="myCarousel" class="carousel slide hidden-lg hidden-md" data-ride="carousel">
+		  <!-- Indicadores -->
+		  <ol class="carousel-indicators">
+			<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+			<li data-target="#myCarousel" data-slide-to="1"></li>
+		  </ol>
+		  <!-- Contenido -->
+		  <div class="carousel-inner">
+			<div class="item active">
+			  <img src="Archivos/images/banner1-sm.jpg" width="100%">
+			</div>
+			<div class="item">
+			  <img src="Archivos/images/banner3-sm.jpg" width="100%">
+			</div>
+		   </div>
+		</div>
+		
+	</div>
+	
+	<!-- Comunidad -->
+	<section id="comunidadxs" class="community">
+		<div class="container hidden-lg hidden-md hidden-sm">
+			<div class="row">
+				<div class="portfolio-wrapper text-center">
+					<div class="community-edition col-md-4 col-sm-12 col-xs-12 wow animated fadeIn" data-wow-delay="0.2s">
+						<a href="Marca.html">
+							<div class="imagen-marca">
+								<h3>NUESTRA MARCA</h3>
+							</div>
+						</a>
+					</div>
+
+					<div class="community-edition col-md-4 col-sm-12 col-xs-12 wow animated fadeIn" data-wow-delay="0.2s">
+						<a href="Feed.html">
+							<div class="imagen-comunidad">
+									<h3>COMUNIDAD</h3>
+							</div>
+						</a>
+					</div>
+
+					<div class="community-edition col-md-4 col-sm-12 col-xs-12 wow animated fadeIn" data-wow-delay="0.2s">
+						<a href="Contacto.html">
+							<div class="imagen-contacto">
+									<h3>CONTACTO</h3>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div> <!-- /container -->		
+	</section>
+	
+	<section id="comunidad" class="community padding-top-30 padding-bottom-30">
+		<div class="container hidden-xs">
+			<div class="row">
+				<div class="portfolio-wrapper text-center">
+					<div class="community-edition col-md-4 col-sm-12 col-xs-12"
+					data-center="opacity: 1"
+					data-300-bottom="opacity: 0;"
+					data-anchor-target="#comunidad">
+						<a href="Marca.html">
+							<div class="imagen-marca">
+								<h3>NUESTRA MARCA</h3>
+							</div>
+						</a>
+					</div>
+
+					<div class="community-edition col-md-4 col-sm-12 col-xs-12"
+					data-center="opacity: 1"
+					data-300-bottom="opacity: 0;"
+					data-anchor-target="#comunidad">
+						<a href="Feed.html">
+							<div class="imagen-comunidad">
+									<h3>COMUNIDAD</h3>
+							</div>
+						</a>
+					</div>
+
+					<div class="community-edition col-md-4 col-sm-12 col-xs-12"
+					data-center="opacity: 1"
+					data-300-bottom="opacity: 0;"
+					data-anchor-target="#comunidad">
+						<a href="Contacto.html">
+							<div class="imagen-contacto">
+									<h3>CONTACTO</h3>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div> <!-- /container -->		
+	</section>
+	
+	<!-- Seccion somos -->
+	<section id="seccion-somos" class="features sections">
+		<div class="container-fluid>
+			<div class="row">
+				<div class="main_features_content2">
+					<div class="col-md-12 col-sm-12 col-xs-12"
+						data-center="opacity: 1"
+						data-300-bottom="opacity: 0;"
+						data-anchor-target="#seccion-somos">
+						<div class="image-somos">
+							<div class="top-mascara">
+								<img src="Archivos/images/mascara-pincel.png" />
+							</div>
+							<p>SOMOS FUNKY</p>
+							<div class="foto-somos">
+								<img src="Archivos/images/somos-funky.png" />
+							</div>
+							<div class="mascara">
+								<img src="Archivos/images/mascara-pincel.png" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<section id="seccion-redes" class="features sections">
+		<div class="container>
+			<div class="row">
+				<div class="main_features_content2"
+				data-center="opacity:1"
+				data-300-bottom="opacity: 0"
+				data-anchor-target="#seccion-redes">
+
+					<div class="head_title text-center">
+						<h1>ÚNETE A NUESTRAS REDES SOCIALES</h1>
+					</div>
+
+					<div class="col-sm-6">
+						<a href="http://www.facebook.com/diversionFunky" target="_blank">
+							<div class="single_features_left face">
+								<img src="Archivos/images/facebook.png" width="40%" />
+							</div>
+						</a>
+					</div>
+					
+					<div class="col-sm-6">
+						<a href="http://www.instagram.com/diversionfunky" target="_blank">
+							<div class="single_features_right insta">
+								<img src="Archivos/images/instagram.png" width="40%" />
+							</div>
+						</a>
+					</div>
+
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<div class="container-fluid wow animated fadeIn" data-wow-delay="0.2s">
+		<div class="separator"></div>
+	</div>
+	
+	<footer id="footer" class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="footer-wrapper wow animated fadeIn" data-wow-delay="0.2s">
+
+                        <div class="col-md-12 col-sm-12 col-xs-12">
+                            <div class="footer-brand">
+								<p>©2017 PULPAFRUIT SAS, reservados todos los derechos.</p>
+                                <img src="Archivos/images/logo-pulpa-fruit.jpg" alt="logo" />
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+    </footer>
+	
+	<div class="scrollup">
+			<a href="#"><i class="fa fa-chevron-up"></i></a>
+	</div>
+	
+	<script src="Archivos/js/vendor/jquery-1.11.2.min.js"></script>
+    <script src="Archivos/js/vendor/bootstrap.min.js"></script>
+	<script src="Archivos/js/main.js"></script>
+	<script src="Archivos/js/plugins.js"></script>
+    <script src="Archivos/js/modernizr.js"></script>
+	<script src="Archivos/js/skrollr.js"></script>
+	<script src="Archivos/js/showmenu.js"></script>
+</body>
+</html>
